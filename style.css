@@ -1,0 +1,371 @@
+/* Palette: pine #23382F, ivory #F8F6F0, stone #EAE5DA,
+   olive #66735E, bronze #A37C51, ink #252823. */
+* { margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body { background: #F8F6F0; color: #252823; font-family: 'Instrument Sans', Arial, sans-serif; font-size: 16px; line-height: 1.6; }
+h1, h2, h3, .brand, .footer-brand, .gallery-caption { font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 600; line-height: 1.08; }
+h1 { font-size: 46px; margin: 12px 0 22px; }
+h2 { font-size: 40px; margin: 8px 0 14px; }
+h3 { font-size: 24px; margin: 6px 0 12px; }
+p { margin-bottom: 16px; }
+a { color: inherit; }
+img { display: block; width: 100%; }
+button, input { font-family: inherit; font-size: 16px; }
+button { color: inherit; }
+.container { max-width: 1100px; margin: 0 auto; padding-left: 22px; padding-right: 22px; }
+.topline { background: #23382F; color: #F8F6F0; text-align: center; padding: 8px 12px; font-size: 12px; }
+.topline span { margin: 0 8px; }
+.site-header { position: sticky; top: 0; z-index: 10; background: #F8F6F0; border-bottom: 1px solid #D9D5C9; }
+.navbar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; padding-top: 15px; padding-bottom: 15px; gap: 8px; }
+.brand { font-size: 28px; text-decoration: none; color: #23382F; }
+.brand span { display: block; font: 10px 'Instrument Sans', Arial, sans-serif; margin-top: 5px; }
+.navlinks { display: none; flex-basis: 100%; }
+.navlinks.open { display: flex; flex-direction: column; gap: 4px; padding: 8px 0; }
+.navlinks a { text-decoration: none; font-size: 13px; font-weight: 600; padding: 9px 6px; }
+.navlinks a:hover { color: #66735E; }
+.navlinks .nav-cta { border: 1px solid #23382F; padding: 9px 15px; text-align: center; }
+.navlinks .nav-cta:hover { background: #23382F; color: #F8F6F0; }
+.menu-button, .filter, .choice, .save-button, .circle-button { background: #F8F6F0; border: 1px solid #BDBCAF; padding: 10px 15px; }
+.menu-button:hover, .filter:hover, .choice:hover, .save-button:hover, .circle-button:hover { background: #EAE5DA; border-color: #23382F; }
+.eyebrow { color: #66735E; font-size: 12px; font-weight: 700; margin-bottom: 10px; }
+.accent { color: #66735E; }
+.italic { font-style: italic; }
+.small { font-size: 13px; color: #5B6258; }
+.hero-section { background: #23382F; color: #F8F6F0; }
+.hero { display: grid; align-items: center; max-width: 1440px; margin: 0 auto; }
+.hero-copy { padding: 56px 24px 30px; }
+.hero-copy .eyebrow { color: #D5C5A9; }
+.hero-copy > p { max-width: 370px; }
+.actions { display: flex; flex-wrap: wrap; align-items: center; gap: 14px; }
+.button { display: inline-block; background: #23382F; border: 1px solid #23382F; color: #F8F6F0; padding: 13px 19px; text-decoration: none; font-size: 14px; font-weight: 600; text-align: center; }
+.button:hover { background: #66735E; border-color: #66735E; }
+.hero-copy .button { background: #F8F6F0; border-color: #F8F6F0; color: #23382F; }
+.hero-copy .button:hover { background: #EAE5DA; border-color: #EAE5DA; }
+.text-link, .card-caption a, .product-actions a, .featured-card a { color: #23382F; font-weight: 600; font-size: 14px; }
+.hero-copy .text-link { color: #F8F6F0; }
+.hero-copy .hero-note { font-size: 12px; color: #D5C5A9; margin: 34px 0 0; }
+.hero-art { display: grid; grid-template-columns: 1fr 1fr; gap: 5px; padding: 0 12px 12px; }
+.hero-main, .hero-mini { overflow: hidden; }
+.hero-art img { width: 100%; }
+.hero-credit { grid-column: span 2; font-size: 11px; margin: 3px 6px 0; color: #D5C5A9; }
+.ribbon { background: #EAE5DA; color: #23382F; display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 7px 18px; padding: 15px 20px; font-size: 12px; font-weight: 600; }
+.section-space { padding-top: 78px; padding-bottom: 54px; }
+.section-heading { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: end; gap: 10px; margin-bottom: 28px; }
+.section-heading > p { max-width: 340px; margin-bottom: 12px; }
+.section-heading > .text-link { margin-bottom: 15px; }
+.featured-grid, .product-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px 12px; }
+.featured-card h3 { font-size: 22px; margin: 13px 0 5px; }
+.featured-card a { font-size: 13px; }
+.photo-frame { overflow: hidden; background: #EAE5DA; }
+.collections-section { background: #EAE5DA; }
+.collection-intro { text-align: center; margin-bottom: 32px; }
+.collection-intro p { max-width: 480px; margin-left: auto; margin-right: auto; }
+.occasion-grid { display: grid; gap: 22px; }
+.occasion-card { display: grid; background: #F8F6F0; align-items: center; }
+.occasion-card .photo-frame { background: #D9D5C9; }
+.card-caption { padding: 28px; }
+.card-caption h3 { font-size: 40px; }
+.card-caption p { max-width: 330px; }
+.card-caption .button { color: #F8F6F0; }
+.collection-bg { background: #F8F6F0; }
+.filter-bar, .filters, .choice-row { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; }
+.filter-bar { justify-content: space-between; border-bottom: 1px solid #D9D5C9; padding-bottom: 15px; }
+.filter-bar p { margin: 0; }
+.filter, .choice, .save-button { font-size: 13px; font-weight: 600; }
+.filter.active, .choice.active, .save-button.active { background: #23382F; color: #F8F6F0; border-color: #23382F; }
+.shortlist { background: #EAE5DA; padding: 15px 18px; margin: 20px 0 28px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px; }
+.shortlist p { margin: 3px 0; }
+.product-info { padding: 12px 0 15px; border-bottom: 1px solid #D9D5C9; }
+.product-info h3 { font-size: 22px; }
+.product-info .eyebrow { font-size: 11px; }
+.product-info .small { margin-bottom: 10px; }
+.product-actions { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 6px; }
+.save-button { padding: 7px 10px; }
+.collection-note { margin: 20px 0 0; }
+.custom-bg { background: #EAE5DA; }
+.builder, .editorial, .contact-grid { display: grid; gap: 24px; align-items: center; }
+.builder-options, .builder-preview, .form-panel, .contact-details { background: #F8F6F0; border: 1px solid #D9D5C9; padding: 22px; }
+.builder-options h3 { font-size: 25px; margin: 6px 0 12px; }
+.choice-row { margin-bottom: 25px; }
+.builder-result { padding: 18px; background: #EAE5DA; }
+.builder-preview { text-align: center; }
+.builder-preview img { max-width: 300px; margin: 0 auto 15px; }
+.builder-preview p { margin: 0; }
+.about-photo { background: #EAE5DA; padding: 18px; }
+.about-photo img { max-width: 360px; margin: 0 auto; }
+.photo-label { text-align: center; font-size: 13px; margin-top: 12px; }
+.editorial-copy p { max-width: 470px; }
+.gallery-bg { background: #23382F; color: #F8F6F0; }
+.gallery-bg .eyebrow, .gallery-bg .small { color: #D5C5A9; }
+.gallery-photo { padding: 15px; background: #EAE5DA; }
+.gallery-photo img { max-width: 280px; margin: 0 auto; }
+.gallery-caption { color: #D5C5A9; font-size: 28px; }
+.circle-button { color: #23382F; font-size: 20px; padding: 8px 17px; }
+.contact-grid { align-items: start; }
+.contact-details hr { border: 0; border-bottom: 1px solid #D9D5C9; margin: 22px 0; }
+.form-panel { background: #EAE5DA; }
+.contact-form label { display: block; font-weight: 600; }
+.contact-form input { display: block; width: 85%; padding: 12px; margin: 9px 0 12px; border: 1px solid #BDBCAF; background: #F8F6F0; }
+.contact-form .button { margin-bottom: 12px; }
+.contact-extra { display: grid; grid-template-columns: 1fr 2fr; align-items: center; gap: 15px; margin-top: 20px; }
+.contact-extra p { font-family: 'Cormorant Garamond', Georgia, serif; font-size: 23px; margin: 0; }
+.footer { background: #23382F; color: #F8F6F0; padding: 42px 0 22px; }
+.footer-grid { display: grid; gap: 20px; }
+.footer .footer-brand { font-size: 34px; }
+.footer h2 { font-family: inherit; font-size: 16px; font-weight: 700; }
+.footer p { font-size: 14px; margin-bottom: 10px; }
+.footer-note { border-top: 1px solid #66735E; padding-top: 16px; margin-top: 22px; font-size: 12px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px; }
+.hidden { display: none; }
+@media (min-width: 600px) {
+    .featured-grid, .product-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 26px 18px; }
+    .occasion-card { grid-template-columns: 1fr 1fr; }
+    .occasion-card.reverse .photo-frame { order: 2; }
+    .card-caption { padding: 30px; }
+}
+@media (min-width: 768px) {
+    .container { padding-left: 28px; padding-right: 28px; }
+    .hero { grid-template-columns: 2fr 3fr; }
+    .hero-copy { padding: 55px 28px 55px 42px; }
+    .hero-art { padding: 12px 12px 12px 0; }
+    h1 { font-size: 46px; }
+    h2 { font-size: 44px; }
+    .section-space { padding-top: 100px; padding-bottom: 76px; }
+    .featured-grid, .product-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 32px 20px; }
+    .occasion-grid { gap: 32px; }
+    .occasion-card .photo-frame img { max-width: 340px; margin: 0 auto; }
+    .card-caption { padding: 40px; }
+    .card-caption h3 { font-size: 46px; }
+    .builder, .editorial, .contact-grid { grid-template-columns: 1fr 1fr; gap: 32px; }
+    .editorial { gap: 60px; }
+    .footer-grid { grid-template-columns: 2fr 1fr 1fr; }
+}
+@media (min-width: 1000px) {
+    .menu-button { display: none; }
+    .navlinks, .navlinks.open { display: flex; flex-basis: auto; flex-direction: row; align-items: center; gap: 12px; padding: 0; }
+    .hero-copy { padding-left: 55px; }
+}
+
+/* V5: small, optional CSS animations. No animation library is used. */
+html { scroll-behavior: smooth; }
+.site-header { z-index: 10; }
+
+/* Smooth feedback on buttons and cards. */
+.button, .navlinks a, .menu-button, .filter, .choice, .save-button, .circle-button {
+    transition: background-color 0.25s, color 0.25s, border-color 0.25s, transform 0.25s;
+}
+.button:hover, .nav-cta:hover { transform: translateY(-3px); }
+.occasion-card, .product-card {
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+.photo-frame { overflow: hidden; }
+.photo-frame img { transition: transform 0.45s ease; }
+.occasion-card:hover .photo-frame img, .product-card:hover .photo-frame img, .featured-card:hover .photo-frame img {
+    transform: scale(1.06);
+}
+
+/* Hero text and photos enter from slightly different positions. */
+.hero-copy { animation: rise-in 0.85s ease both; }
+.hero-art { animation: photo-in 1s ease 0.15s both; }
+.hero-mini { animation: gentle-float 2.2s ease-in-out 1.15s 1; }
+
+/* JavaScript adds this class when an element enters the screen. */
+.revealed { animation: rise-in 0.65s ease both; }
+
+/* Alternate the two identical fades when a gallery photo changes. */
+.image-fade-a { animation: fade-a 0.45s ease both; }
+.image-fade-b { animation: fade-b 0.45s ease both; }
+
+@keyframes rise-in {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+@keyframes photo-in {
+    from { opacity: 0; transform: translateX(20px); }
+    to { opacity: 1; transform: translateX(0); }
+}
+@keyframes gentle-float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-9px); }
+}
+@keyframes fade-a {
+    from { opacity: 0.25; }
+    to { opacity: 1; }
+}
+@keyframes fade-b {
+    from { opacity: 0.25; }
+    to { opacity: 1; }
+}
+/* Respect the visitor's reduced-motion preference. */
+@media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    .hero-copy, .hero-art, .hero-mini, .revealed, .image-fade-a, .image-fade-b { animation: none; }
+    .button, .navlinks a, .menu-button, .filter, .choice, .save-button, .circle-button,
+    .occasion-card, .product-card, .photo-frame img { transition: none; }
+    .button:hover, .nav-cta:hover, .occasion-card:hover .photo-frame img,
+    .product-card:hover .photo-frame img, .featured-card:hover .photo-frame img { transform: none; }
+}
+
+
+/* V6: flower-themed motion. All petals are small CSS shapes, not image files. */
+.flower-loader {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 100;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: #F8F6F0;
+    color: #23382F;
+    pointer-events: none;
+}
+.flower-loader.hidden { display: none; }
+.flower-loader.leaving { animation: loader-out 0.4s ease both; }
+.loader-name {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: 38px;
+    margin: 16px 0 4px;
+    animation: rise-in 0.65s ease both;
+}
+.loader-caption { font-size: 13px; color: #66735E; }
+.bloom-flower { position: relative; width: 108px; height: 108px; }
+.bloom-petal {
+    position: absolute;
+    top: 9px;
+    left: 40px;
+    width: 28px;
+    height: 45px;
+    border-radius: 70% 70% 50% 50%;
+    background: #C98E97;
+    transform-origin: 50% 100%;
+}
+.petal-1 { transform: rotate(0deg); }
+.petal-2 { transform: rotate(60deg); background: #DDB3B6; }
+.petal-3 { transform: rotate(120deg); }
+.petal-4 { transform: rotate(180deg); background: #DDB3B6; }
+.petal-5 { transform: rotate(240deg); }
+.petal-6 { transform: rotate(300deg); background: #DDB3B6; }
+.bloom-centre {
+    position: absolute;
+    top: 44px;
+    left: 44px;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background: #A37C51;
+}
+.flower-loader .bloom-flower { animation: open-bloom 0.95s ease both; }
+@keyframes open-bloom {
+    from { opacity: 0; transform: scale(0.15) rotate(-55deg); }
+    65% { opacity: 1; transform: scale(1.1) rotate(8deg); }
+    to { opacity: 1; transform: scale(1) rotate(0); }
+}
+@keyframes loader-out { from { opacity: 1; } to { opacity: 0; } }
+/* Wait until the welcome is finished before the hero enters. */
+.intro-playing .hero-copy, .intro-playing .hero-art, .intro-playing .hero-mini { animation: none; }
+
+/* Petals float continuously across the visible page, without blocking clicks. */
+.hero-section { position: relative; overflow: hidden; }
+.petal-shower { position: fixed; top: 0; left: 0; width: 100%; height: 100%; z-index: 8; pointer-events: none; overflow: hidden; }
+.falling-petal {
+    position: absolute;
+    top: -35px;
+    width: 14px;
+    height: 23px;
+    border-radius: 75% 15% 75% 25%;
+    background: #DDB3B6;
+    opacity: 0;
+}
+.intro-finished .falling-petal { animation: petal-drift 14s linear infinite; }
+/* Negative delays spread petals across the screen from the start. */
+.intro-finished .drift-1 { left: 8%; animation-delay: -2s; }
+.intro-finished .drift-2 { left: 23%; animation-delay: -9s; animation-duration: 17s; background: #F1DDCF; }
+.intro-finished .drift-3 { left: 38%; animation-delay: -5s; animation-duration: 12s; }
+.intro-finished .drift-4 { left: 52%; animation-delay: -12s; animation-duration: 16s; background: #F1DDCF; }
+.intro-finished .drift-5 { left: 66%; animation-delay: -7s; }
+.intro-finished .drift-6 { left: 78%; animation-delay: -3s; animation-duration: 18s; }
+.intro-finished .drift-7 { left: 89%; animation-delay: -11s; animation-duration: 15s; background: #F1DDCF; }
+.intro-finished .drift-8 { left: 96%; animation-delay: -6s; animation-duration: 13s; }
+@keyframes petal-drift {
+    0% { opacity: 0; transform: translate(0, 0) rotate(0deg); }
+    10% { opacity: 0.72; }
+    25% { transform: translate(-18px, 27vh) rotate(95deg); }
+    50% { transform: translate(12px, 54vh) rotate(185deg); }
+    75% { transform: translate(-35px, 81vh) rotate(275deg); }
+    90% { opacity: 0.65; }
+    100% { opacity: 0; transform: translate(-55px, 110vh) rotate(360deg); }
+}
+.petal-toggle { background: transparent; color: #F8F6F0; border: 1px solid #A5B0A5; padding: 3px 8px; margin-left: 8px; font-size: 12px; }
+.petal-toggle:hover { background: #66735E; }
+.petals-paused .petal-shower { display: none; }
+
+/* A little flower appears when a bouquet is saved. */
+.save-button { position: relative; }
+.save-button.active::after {
+    content: '✿';
+    position: absolute;
+    left: 50%;
+    top: -12px;
+    color: #A37C51;
+    font-size: 24px;
+    pointer-events: none;
+    animation: saved-bloom 0.85s ease both;
+}
+@keyframes saved-bloom {
+    0% { opacity: 0; transform: translate(-50%, 8px) scale(0.3) rotate(-35deg); }
+    38% { opacity: 1; transform: translate(-50%, -12px) scale(1.2) rotate(15deg); }
+    100% { opacity: 0; transform: translate(-50%, -34px) scale(0.7) rotate(30deg); }
+}
+
+/* A miniature bloom rewards each bouquet-builder selection. */
+.builder-preview { position: relative; }
+.builder-spark { position: absolute; top: 10px; right: 10px; z-index: 2; pointer-events: none; opacity: 0; }
+.builder-spark .bloom-flower { transform: scale(0.64); }
+.bloom-a .builder-spark { animation: builder-bloom-a 0.85s ease both; }
+.bloom-b .builder-spark { animation: builder-bloom-b 0.85s ease both; }
+@keyframes builder-bloom-a {
+    0% { opacity: 0; transform: scale(0.2) rotate(-40deg); }
+    40% { opacity: 1; transform: scale(1) rotate(10deg); }
+    100% { opacity: 0; transform: translateY(-15px) scale(0.8) rotate(25deg); }
+}
+@keyframes builder-bloom-b {
+    0% { opacity: 0; transform: scale(0.2) rotate(-40deg); }
+    40% { opacity: 1; transform: scale(1) rotate(10deg); }
+    100% { opacity: 0; transform: translateY(-15px) scale(0.8) rotate(25deg); }
+}
+
+/* Small editorial details: staggered cards and a sliding nav underline. */
+.featured-card.revealed:nth-of-type(2), .product-card.revealed:nth-of-type(2n) { animation-delay: 0.08s; }
+.featured-card.revealed:nth-of-type(3) { animation-delay: 0.16s; }
+.featured-card.revealed:nth-of-type(4) { animation-delay: 0.24s; }
+.navlinks a { position: relative; }
+.navlinks a::after {
+    content: '';
+    position: absolute;
+    left: 6px;
+    right: 6px;
+    bottom: 4px;
+    border-bottom: 1px solid #A37C51;
+    transform: scaleX(0);
+    transition: transform 0.25s ease;
+}
+.navlinks a:hover::after { transform: scaleX(1); }
+.navlinks .nav-cta::after { display: none; }
+
+@media (prefers-reduced-motion: reduce) {
+    .flower-loader, .petal-shower, .petal-toggle, .builder-spark, .save-button.active::after { display: none; }
+    .intro-finished .falling-petal, .bloom-a .builder-spark, .bloom-b .builder-spark { animation: none; }
+    .navlinks a::after { transition: none; }
+}
+
+/* V7: a flower cursor for mouse users, with a deeper pink flower over links. */
+@media (hover: hover) and (pointer: fine) {
+    body { cursor: url("images/flower-cursor.png") 16 16, auto; }
+    a, button, label[for], input[type="checkbox"], input[type="radio"] {
+        cursor: url("images/flower-pointer.png") 16 16, pointer;
+    }
+    input[type="text"], input[type="email"], input[type="number"] { cursor: text; }
+}
